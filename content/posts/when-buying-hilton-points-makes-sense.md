@@ -5,6 +5,10 @@ date: 2026-11-02
 tag: Hotels
 takeaway: Check that the award is available before buying points, and compare the cash cost of filling the gap with a comparable paid stay.
 draft: false
+image: /images/journal/city-hotel-room.jpg
+imageAlt: Hotel bed beside a window overlooking city rooftops
+imageCredit: Illustrative hotel photo from Pexels
+imageSource: https://www.pexels.com/photo/a-bedroom-with-a-city-view-4890676/
 ---
 Buying hotel points sounds strange the first time you see it. Why pay money for a made-up currency instead of simply paying for the hotel?
 

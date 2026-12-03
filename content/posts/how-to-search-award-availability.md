@@ -5,6 +5,10 @@ date: 2026-10-31
 tag: Award Travel
 takeaway: Look for the long flight first, then confirm the cabin, price, and passenger count in the program you’ll use to book.
 draft: false
+image: /images/journal/departure-board.jpg
+imageAlt: Flight information screens in the Frankfurt Airport departure hall
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/a-large-sign-with-an-airport-terminal-in-the-background-27396182/
 ---
 One of the easiest mistakes in points and miles is transferring rewards before confirming that the flight you want can actually be booked.
 

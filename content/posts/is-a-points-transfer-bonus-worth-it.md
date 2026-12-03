@@ -3,9 +3,12 @@ title: Is a points transfer bonus worth it? Work backward from the award
 description: Calculate how many bank points to transfer, account for rounding, and compare the fees against a no-bonus award.
 date: 2026-12-02
 tag: Points Strategy
-image: /images/city.svg
 takeaway: Calculate what leaves your bank account in points, then compare the cash fees. A bigger bonus can still lead to a worse booking.
 draft: false
+image: /images/journal/air-travel-documents.jpg
+imageAlt: Passport and tickets sitting on top of a closed laptop
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/close-up-shot-of-a-passport-and-tickets-on-top-of-a-laptop-7310015/
 ---
 A 25% transfer bonus sounds like a sale. What you’re getting is 25% more airline miles for the bank points you move. The airline can still charge more miles, higher fees, or both. Here’s how I’d decide without getting distracted by the headline.
 

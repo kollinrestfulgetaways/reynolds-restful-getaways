@@ -33,3 +33,7 @@
   .journal-intro { padding-block: 2.75rem 1.8rem; }
   .journal-archive, .journal-related, .journal-latest { padding-block: 2rem 3rem; }
 }
+
+.journal-cover { margin: 0; }
+.journal-photo-credit { text-align: right; font-size: .8125rem; padding-top: .55rem; color: #535d64; }
+.journal-photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }

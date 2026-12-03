@@ -5,6 +5,10 @@ date: 2026-11-04
 tag: Trip Planning
 takeaway: Base yourself in Edinburgh first, pick one stop on the way south, and keep a few nights for London.
 draft: false
+image: /images/journal/edinburgh.jpg
+imageAlt: A panoramic view of Edinburgh’s skyline and castle
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/panoramic-view-of-edinburgh-skyline-with-castle-34987668/
 ---
 Trying to fit Scotland and England into one week can turn into a checklist trip very quickly. My priority would be keeping the route simple: **start in Edinburgh, make one worthwhile stop on the way south, and finish in London.**
 

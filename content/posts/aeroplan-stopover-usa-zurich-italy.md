@@ -5,6 +5,10 @@ date: 2026-11-03
 tag: Award Travel
 takeaway: Search each leg before combining the itinerary, then compare a single stopover award with booking the flights separately.
 draft: false
+image: /images/journal/zurich.jpg
+imageAlt: The Limmat River flanked by buildings in Zurich
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/panorama-of-limmat-river-in-zurich-switzerland-18415763/
 ---
 One of the Aeroplan features I find most interesting is the ability to turn one international award into a two-destination trip by adding a stopover.
 

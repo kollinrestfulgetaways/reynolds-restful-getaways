@@ -20,9 +20,9 @@ const categories = new Map([
   ['Points Strategy', 'Points strategy'], ['Organization', 'Points strategy'],
 ]);
 const category = post => categories.get(post.tag) || 'Points strategy';
-const image = post => post.image || (
-  category(post) === 'Flights' ? '/images/airplane.svg' :
-  category(post) === 'Hotels' ? '/images/hotel.svg' : '/images/city.svg'
+const image = post => post.image && !post.image.endsWith('.svg') ? post.image : (
+  category(post) === 'Flights' ? '/images/journal/connections.jpg' :
+  category(post) === 'Hotels' ? '/images/journal/city-hotel-room.jpg' : '/images/tokyo-kaminarimon.jpg'
 );
 
 function metadata(title, description, route, imagePath, type) {
@@ -52,7 +52,8 @@ function articleBody(post) {
   });
   const contents = chapters.length > 1 ? `<nav class="journal-contents" aria-label="In this article"><h2>In this article</h2><ul>${chapters.map(({ id, title }) => `<li><a href="#${id}">${title.replace(/<\/?a\b[^>]*>/g, '')}</a></li>`).join('')}</ul></nav>` : '';
   const takeaway = post.takeaway ? `<div class="journal-takeaway"><span class="eyebrow">Quick take</span><p>${escapeHtml(post.takeaway)}</p></div>` : '';
-  const hero = post.image && !post.image.endsWith('.svg') ? `<div class="article-image journal-image"><img src="${escapeHtml(post.image)}" alt="" fetchpriority="high"></div>` : '';
+  const credit = post.imageSource && post.imageCredit ? `<figcaption class="wrap journal-photo-credit"><a href="${escapeHtml(post.imageSource)}">${escapeHtml(post.imageCredit)}</a></figcaption>` : '';
+  const hero = `<figure class="journal-cover"><div class="article-image journal-image"><img src="${escapeHtml(image(post))}" alt="${escapeHtml(post.imageAlt || '')}" fetchpriority="high"></div>${credit}</figure>`;
   const related = posts.filter(p => p.slug !== post.slug).sort((a, b) =>
     Number(category(b) === category(post)) - Number(category(a) === category(post))
   ).slice(0, 3);

@@ -5,6 +5,8 @@ date: 2026-10-30
 tag: Points Strategy
 takeaway: Subtract the fees you would still pay on an award before comparing the reward cost with a cash price you would actually pay.
 draft: false
+image: /images/paris-rooftop-dinner.jpg
+imageAlt: Dinner at a rooftop table in Paris
 ---
 Having enough points for a flight does not automatically mean I should use them.
 

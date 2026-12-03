@@ -3,9 +3,12 @@ title: When a positioning flight is worth it for an award trip
 description: Compare a separate flight to a bigger airport with a through-ticket, including the costs and risks a cheaper award can hide.
 date: 2026-12-02
 tag: Award Travel
-image: /images/airplane.svg
 takeaway: Compare the full cost from your front door. For a separate connection ahead of a hard-to-replace award, price in an overnight before deciding.
 draft: false
+image: /images/journal/connections.jpg
+imageAlt: Passenger airplanes parked at neighboring airport gates
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/airplanes-at-an-airport-17946135/
 ---
 If you live near a smaller airport, some of the most tempting award prices start at a hub you can’t reach directly from home. A **positioning flight** gets you to that hub, often on a separate ticket. The big question is how much you save once you make the connection practical.
 

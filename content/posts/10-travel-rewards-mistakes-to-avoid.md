@@ -5,6 +5,10 @@ date: 2026-10-27
 tag: Basics
 takeaway: Choose a trip before you choose a card, and track the cash costs alongside the points.
 draft: false
+image: /images/journal/planning-map.jpg
+imageAlt: A traveler planning a trip with a paper map, passport, and laptop
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/person-pointing-a-location-on-the-map-1051075/
 ---
 Travel rewards can save a lot of money, but the system is very good at making people feel like they are winning even when they are spending more than they planned.
 

@@ -3,9 +3,12 @@ title: Hilton’s fifth night free: When it’s worth booking with points
 description: Compare an eligible five-night Hilton award with a paid stay, a shorter trip, and a paid room upgrade before you commit.
 date: 2026-12-02
 tag: Hotels
-image: /images/hotel.svg
 takeaway: Search all five nights in one reservation and compare the total for the same room and terms. A lower points rate doesn’t make an extra day of travel free.
 draft: false
+image: /images/journal/resort-room.jpg
+imageAlt: A hotel guest room with a large bed and balcony
+imageCredit: Illustrative hotel photo from Pexels
+imageSource: https://www.pexels.com/photo/a-bedroom-with-a-large-bed-and-a-balcony-overlooking-the-ocean-27195986/
 ---
 A fifth night for zero extra points can make a hotel award more appealing. The comparison I’d make is the **total for the stay**, not the nightly rate that catches your eye on the calendar.
 
