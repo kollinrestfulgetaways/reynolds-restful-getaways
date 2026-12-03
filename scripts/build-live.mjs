@@ -1,4 +1,5 @@
 import {buildJournal} from './build-journal.mjs';
+import {buildEditorial} from './build-editorial.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -71,7 +72,7 @@ js += `\n(() => {
       payload.set('_subject','New Reynolds Restful Getaways newsletter signup'); payload.set('_template','table'); payload.set('_captcha','false'); payload.set('_honey',String(data.get('website')||'')); payload.set('_url',window.location.href);
       try{
         const response=await fetch('https://formsubmit.co/ajax/kollin@reynoldsrestfulgetaways.com',{method:'POST',headers:{Accept:'application/json'},body:payload});
-        const result=await response.json().catch(()=>({})); if(!response.ok||result.success===false)throw new Error('submit failed');
+        const result=await response.json().catch(()=>({})); if(!response.ok||(result.success!==true&&result.success!=='true'))throw new Error('submit failed');
         try{localStorage.setItem(doneKey,'1')}catch{}; done(); if(typeof window.gtag==='function')window.gtag('event','newsletter_signup',{method:'FormSubmit',form_id:'newsletter'}); if(status)status.textContent='Thanks — your travel notes request was received.';
       }catch{if(button){button.disabled=false;button.textContent='Request travel notes'};if(status)status.textContent='I could not submit that request. Please try again in a moment.'}
     },true);
@@ -102,4 +103,5 @@ const urls=new Map();
 for(const xml of [legacy,modern])for(const match of xml.matchAll(/<url>.*?<loc>(.*?)<\/loc>.*?<\/url>/gs))urls.set(match[1].replace(/\/$/,''),match[0]);
 fs.writeFileSync(path.join(dist,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[...urls.values()].join('')}</urlset>\n`);
 fs.rmSync(path.join(dist,'sitemap-redesign.xml'),{force:true});
+buildEditorial(dist);
 console.log('Applied redesigned site; newsletter submits in place.');
