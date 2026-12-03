@@ -3,6 +3,7 @@ title: When buying Hilton points can make sense — and when I would skip it
 description: A simple way to compare the cost of buying Hilton Honors points with paying cash for the hotel.
 date: 2026-11-02
 tag: Hotels
+takeaway: Check that the award is available before buying points, and compare the cash cost of filling the gap with a comparable paid stay.
 draft: false
 ---
 Buying hotel points sounds strange the first time you see it. Why pay money for a made-up currency instead of simply paying for the hotel?

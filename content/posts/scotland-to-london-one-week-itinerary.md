@@ -3,6 +3,7 @@ title: How I would plan one week from Edinburgh to London
 description: A realistic Scotland-to-London route that leaves room to enjoy the trip instead of spending the entire week changing hotels.
 date: 2026-11-04
 tag: Trip Planning
+takeaway: Base yourself in Edinburgh first, pick one stop on the way south, and keep a few nights for London.
 draft: false
 ---
 Trying to fit Scotland and England into one week can turn into a checklist trip very quickly. My priority would be keeping the route simple: **start in Edinburgh, make one worthwhile stop on the way south, and finish in London.**

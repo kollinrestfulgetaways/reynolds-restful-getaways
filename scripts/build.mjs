@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
-const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json'), 'utf8'));
+export const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json'), 'utf8'));
 const cards = JSON.parse(fs.readFileSync(path.join(root, 'data/cards.json'), 'utf8'));
 const templates = JSON.parse(fs.readFileSync(path.join(root, 'data/templates.json'), 'utf8'));
 site.url = (process.env.SITE_URL || site.url).replace(/\/$/, '');
@@ -118,7 +118,7 @@ fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
 fs.cpSync(path.join(root,'public'), dist, { recursive: true });
 
-const posts = readMarkdownDir('posts').filter(p => p.draft !== true).sort((a,b)=>(new Date(b.date)-new Date(a.date)) || ((b.featured===true)-(a.featured===true)));
+export const posts = readMarkdownDir('posts').filter(p => p.draft !== true).sort((a,b)=>(new Date(b.date)-new Date(a.date)) || ((b.featured===true)-(a.featured===true)));
 const guides = readMarkdownDir('guides').sort((a,b)=>new Date(b.date)-new Date(a.date));
 const pages = readMarkdownDir('pages');
 const leadPost = posts.find(p => p.featured === true) || posts[0];

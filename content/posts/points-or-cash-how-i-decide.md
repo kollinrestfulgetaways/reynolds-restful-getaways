@@ -3,6 +3,7 @@ title: Points or cash? The simple comparison I use before booking travel
 description: A practical framework for deciding when to redeem points and when paying cash is the better travel deal.
 date: 2026-10-30
 tag: Points Strategy
+takeaway: Subtract the fees you would still pay on an award before comparing the reward cost with a cash price you would actually pay.
 draft: false
 ---
 Having enough points for a flight does not automatically mean I should use them.

@@ -3,6 +3,7 @@ title: How I search award availability before transferring points
 description: A repeatable search process that helps avoid moving flexible points into an airline program too early.
 date: 2026-10-31
 tag: Award Travel
+takeaway: Look for the long flight first, then confirm the cabin, price, and passenger count in the program you’ll use to book.
 draft: false
 ---
 One of the easiest mistakes in points and miles is transferring rewards before confirming that the flight you want can actually be booked.

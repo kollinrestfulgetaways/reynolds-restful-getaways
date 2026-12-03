@@ -3,6 +3,7 @@ title: 10 travel rewards mistakes I would avoid as a beginner
 description: The mistakes that can make points and credit-card rewards more expensive, less flexible, or harder to use.
 date: 2026-10-27
 tag: Basics
+takeaway: Choose a trip before you choose a card, and track the cash costs alongside the points.
 draft: false
 ---
 Travel rewards can save a lot of money, but the system is very good at making people feel like they are winning even when they are spending more than they planned.
