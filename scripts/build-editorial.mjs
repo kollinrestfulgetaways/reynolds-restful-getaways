@@ -31,11 +31,11 @@ const paths = [
 function mark(route, target) {
   return route === target || route.startsWith(target) ? ' aria-current="' + (route === target ? 'page' : 'true') + '"' : '';
 }
-function shell(route) {
-  return `<a class="skip-link" href="#main">Skip to content</a><header class="ed-header"><div class="ed-top"><div class="ed-wrap"><span>Independent points &amp; travel guides</span><div><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></div></div></div><div class="ed-wrap ed-brand-row"><a class="ed-brand" href="/" aria-label="Reynolds Restful Getaways home"><span class="ed-monogram" aria-hidden="true">R<span>R</span>G</span><span>Reynolds<br><small>Restful Getaways</small></span></a><div class="ed-brand-actions"><a class="ed-search-link" href="/search/"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.8"/><path d="m15 15 5 5"/></svg>Search</a><button type="button" class="ed-menu" aria-expanded="false" aria-controls="ed-nav">Menu</button></div></div><nav class="ed-nav" aria-label="Main navigation" id="ed-nav"><div class="ed-wrap">${nav.map(([u,l])=>`<a href="${u}"${mark(route,u)}>${l}</a>`).join('')}</div></nav></header>`;
+function shell(route, brand) {
+  return `<a class="skip-link" href="#main">Skip to content</a><header class="ed-header"><div class="ed-top"><div class="ed-wrap"><span>Independent points &amp; travel guides</span><div><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></div></div></div><div class="ed-wrap ed-brand-row">${brand}<div class="ed-brand-actions"><a class="ed-search-link" href="/search/"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.8"/><path d="m15 15 5 5"/></svg>Search</a><button type="button" class="ed-menu" aria-expanded="false" aria-controls="ed-nav">Menu</button></div></div><nav class="ed-nav" aria-label="Main navigation" id="ed-nav"><div class="ed-wrap">${nav.map(([u,l])=>`<a href="${u}"${mark(route,u)}>${l}</a>`).join('')}</div></nav></header>`;
 }
-function footer() {
-  return `<footer class="ed-footer"><div class="ed-wrap ed-footer-inner"><div><a href="/" class="ed-footer-brand">Reynolds Restful Getaways</a><p>Real trips, practical points advice, and the math behind the booking.</p></div><div><strong>Explore</strong><a href="/start/">Start here</a><a href="/posts/">Journal</a><a href="/guides/">Guides</a><a href="/templates/">Free tools</a></div><div><strong>About the site</strong><a href="/about/">About Kollin</a><a href="/contact/">Contact</a><a href="/work-with-me/">Partnerships</a><a href="/rss.xml">RSS feed</a></div><div><strong>Transparency</strong><a href="/disclosure/">Referral disclosure</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></div><div class="ed-wrap ed-copyright">© ${new Date().getUTCFullYear()} Reynolds Restful Getaways. Some links may earn a referral bonus. Always compare the public offer.</div></footer>`;
+function footer(brand) {
+  return `<footer class="ed-footer"><div class="ed-wrap ed-footer-inner"><div>${brand.replace('class="ed-brand"', 'class="ed-brand ed-footer-brand"')}<p>Real trips, practical points advice, and the math behind the booking.</p></div><div><strong>Explore</strong><a href="/start/">Start here</a><a href="/posts/">Journal</a><a href="/guides/">Guides</a><a href="/templates/">Free tools</a></div><div><strong>About the site</strong><a href="/about/">About Kollin</a><a href="/contact/">Contact</a><a href="/work-with-me/">Partnerships</a><a href="/rss.xml">RSS feed</a></div><div><strong>Transparency</strong><a href="/disclosure/">Referral disclosure</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></div><div class="ed-wrap ed-copyright">© ${new Date().getUTCFullYear()} Reynolds Restful Getaways. Some links may earn a referral bonus. Always compare the public offer.</div></footer>`;
 }
 function label(text) { return `<span class="ed-kicker">${esc(text)}</span>`; }
 function heading(kicker, title, link, linkLabel) {
@@ -85,6 +85,11 @@ function newPage(route, title, description, body, noindex = false) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | ${esc(site.name)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(site.url + route)}">${noindex?'<meta name="robots" content="noindex,follow">':''}<link rel="icon" href="/favicon.svg"></head><body>${body}</body></html>`;
 }
 export function buildEditorial(dist) {
+  // Reuse the exact globe, plane, and wordmark from the previous homepage.
+  const oldHome = fs.readFileSync(path.join(dist,'index.html'),'utf8');
+  const original = oldHome.match(/<a class="brand" href="\/"[^>]*>[\s\S]*?<\/a>/)?.[0];
+  if (!original) throw new Error('Original Reynolds Restful Getaways logo is missing.');
+  const brand = original.replace('class="brand"', 'class="ed-brand"');
   const remove = ['sample-travel-card','sample-hotel-card','sample-cash-back-card'];
   for (const slug of remove) fs.rmSync(path.join(dist,'cards',slug), {recursive:true,force:true});
   const aliases = {'/posts/tokyo-japan-points-trip/':'/guides/tokyo-japan-points-trip/','/resources/':'/guides/'};
@@ -120,10 +125,10 @@ export function buildEditorial(dist) {
         } else if(route==='/templates/'){
           html=html.replace('</main>',`<section class="ed-wrap ed-tool-shelf ed-note"><h2>Plan your first points trip</h2><p>Work through a complete itinerary or run the math on a cash-versus-points booking.</p><a href="/downloads/first-points-trip-worksheet.md" download>Download the trip worksheet</a><a href="/calculator/">Points vs. cash calculator</a></section></main>`);
         }
-        html=html.replace(/<body(?:\s[^>]*)?>[\s\S]*?(?=<main\b)/,()=>`<body class="rrg-editorial">${shell(route)}`);
+        html=html.replace(/<body(?:\s[^>]*)?>[\s\S]*?(?=<main\b)/,()=>`<body class="rrg-editorial">${shell(route, brand)}`);
         html=html.replace(/<main>/,'<main id="main">');
-        html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,()=>footer());
-        if(!html.includes('class="ed-footer"')) html=html.replace('</body>',()=>footer()+'</body>');
+        html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,()=>footer(brand));
+        if(!html.includes('class="ed-footer"')) html=html.replace('</body>',()=>footer(brand)+'</body>');
         if(route!=='/posts/tokyo-japan-points-trip/') html=html.replaceAll('href="/posts/tokyo-japan-points-trip/"','href="/guides/tokyo-japan-points-trip/"');
         html=html.replace('</head>','<link rel="stylesheet" href="/editorial.css"><script defer src="/editorial.js"></script></head>');
         fs.writeFileSync(file,html);
