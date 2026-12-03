@@ -3,7 +3,10 @@ title: The beginner roadmap I would use to start with travel rewards
 description: A simple, low-stress way to go from zero points to a real trip without opening cards randomly.
 date: 2026-11-06
 tag: Basics
+takeaway: Pick one trip and estimate its cost first. Then earn the points you know you have a use for.
 draft: false
+image: /images/tokyo-kaminarimon.jpg
+imageAlt: Kaminarimon gate at Sensō-ji in Tokyo
 ---
 Travel rewards get complicated when the goal becomes "earn as many points as possible." I think the easier approach is the opposite: **pick a trip first, then build the points strategy around it.**
 

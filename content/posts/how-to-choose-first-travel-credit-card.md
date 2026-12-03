@@ -3,7 +3,12 @@ title: How I would choose a first travel credit card
 description: The questions that matter more than a flashy welcome bonus when you are choosing your first rewards card.
 date: 2026-11-05
 tag: Credit Cards
+takeaway: Start with the trip you want and the spending you already do. Compare a card by how you would use it after the welcome bonus.
 draft: false
+image: /images/journal/booking-desk.jpg
+imageAlt: Laptop, credit cards, and a travel magazine on a desk
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/magazine-credit-cards-a-laptop-and-eyeglasses-on-a-table-8937442/
 ---
 There is no single best first travel card because the best card depends on what you are trying to do with it.
 

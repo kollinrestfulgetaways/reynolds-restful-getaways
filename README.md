@@ -62,7 +62,7 @@ Run:
 npm run new:post -- "How I booked a trip to Japan with points"
 ```
 
-That creates a draft in `content/posts/`. Edit the Markdown file, then change:
+That creates a draft in `content/posts/`. Edit the Markdown file, set a real title, description, and category tag, and add an optional `takeaway:` line for the Quick take box. Use `##` for sections; the journal builds the table of contents automatically. To include the post in the live build, change:
 
 ```text
 draft: true

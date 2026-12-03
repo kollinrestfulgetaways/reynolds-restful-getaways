@@ -3,7 +3,12 @@ title: How I track credit cards, points, annual fees, and benefits in one place
 description: The simple fields I use to keep a rewards setup organized without turning it into a second job.
 date: 2026-10-28
 tag: Organization
+takeaway: Put annual fees, spending deadlines, and expiration dates in one place so you can act before they cost you money.
 draft: false
+image: /images/journal/booking-desk.jpg
+imageAlt: Laptop, credit cards, and a travel magazine on a desk
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/magazine-credit-cards-a-laptop-and-eyeglasses-on-a-table-8937442/
 ---
 The more cards and loyalty programs you add, the easier it is to lose money through disorganization.
 

@@ -4,6 +4,7 @@ description: Paris was my wife’s dream trip for years, and points and miles ar
 date: 2026-11-07
 tag: Trip Report
 image: /images/paris-eiffel-street.jpg
+takeaway: Our first points trip to Paris began with a destination we already wanted to visit. The rewards helped us make the trip happen.
 draft: false
 ---
 Points and miles changed the way I look at travel.

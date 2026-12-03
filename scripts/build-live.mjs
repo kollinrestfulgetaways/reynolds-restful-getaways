@@ -1,4 +1,4 @@
-import './build.mjs';
+import {buildJournal} from './build-journal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -18,6 +18,7 @@ const ga4Tag=`<!-- Google tag (gtag.js) -->
   gtag('config', '${GA4_ID}');
 </script>`;
 fs.cpSync(overlay,dist,{recursive:true});
+buildJournal({dist,overlay});
 
 function patchHtml(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){

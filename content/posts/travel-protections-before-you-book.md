@@ -3,7 +3,12 @@ title: The travel protections I check before putting a trip on a credit card
 description: A pre-booking checklist for trip cancellation, delay, baggage, rental-car coverage, and the fine print that matters.
 date: 2026-10-29
 tag: Credit Cards
+takeaway: Check the current benefit guide for what it covers, how you must pay, and what proof you would need for a claim.
 draft: false
+image: /images/journal/air-travel-documents.jpg
+imageAlt: Passport and tickets sitting on top of a closed laptop
+imageCredit: Cover photo from Pexels
+imageSource: https://www.pexels.com/photo/close-up-shot-of-a-passport-and-tickets-on-top-of-a-laptop-7310015/
 ---
 Travel protections are one of the least exciting credit-card benefits until a flight gets canceled, a bag disappears, or a trip is interrupted.
 
