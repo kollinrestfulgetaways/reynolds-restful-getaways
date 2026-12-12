@@ -4,7 +4,7 @@ description: A 40% Chase transfer bonus can stretch Virgin Points for flights to
 date: 2026-12-11
 tag: Award Travel
 takeaway: Check a real award seat and its cash fees before transferring. The bonus is available through December 30, 2026.
-draft: true
+draft: false
 image: https://images.unsplash.com/photo-1570097703229-b195d6dd291f?auto=format&fit=crop&w=1600&q=85
 imageAlt: The Eiffel Tower stands across the water in Paris during the day
 imageCredit: Anthony DELANOIX / Unsplash
@@ -17,11 +17,11 @@ A 40% Chase Ultimate Rewards transfer bonus to Virgin Atlantic Flying Club can h
 
 | Trip idea | Published starting price | Chase points with the 40% bonus | Cash and caveat |
 |---|---:|---:|---|
-| New York (JFK) to London or Manchester, one-way Economy Saver | 6,000 Virgin Points | 5,000 Chase points transfers into 7,000 Virgin Points | Virgin advertises US departures from $93.10 in taxes, fees and charges one-way. Saver seats are limited; search actual dates. |
+| New York (JFK) to London, one-way Economy Saver | 6,000 Virgin Points | 5,000 Chase points transfers into 7,000 Virgin Points | Virgin advertises this starting price with $93.10 in taxes, fees and charges. Saver seats are limited; search actual dates. |
 | New York to Paris, one-way Air France Business, off-peak partner award | 48,500 Virgin Points | 35,000 Chase points transfers into 49,000 Virgin Points | Partner-chart rate, not live inventory. Taxes and surcharges vary; verify the final total. |
-| Virgin Hotels stay in New Orleans, Dallas, Nashville, or New York | 25,000–32,500 Virgin Points in listings checked | Roughly 17,858–23,215 Chase points by arithmetic | Some listings showed $40.16–$71.61 in taxes and fees. Dates, rooms, and US account availability were not confirmed. |
+| Miami to London, one-way Economy Saver | 7,500 Virgin Points | 6,000 Chase points transfers into 8,400 Virgin Points | Virgin advertises a $93.10 starting fee. Saver seats are limited; search actual dates. |
 
-For the flight examples, the simple calculation is the Virgin Points price divided by 1.4. Chase transfer increments and offer terms can affect the actual amount; use the transfer preview to confirm before submitting. Hotel listings are a separate Virgin Red redemption route, so confirm the account's eligibility and terms.
+For the flight examples, the simple calculation is the Virgin Points price divided by 1.4. Chase transfers are made in 1,000-point increments, so use the transfer preview to confirm the bonus and the actual amount before submitting. The figures below are published starting prices, not seats confirmed for travel dates.
 
 ### 1. A low-points hop to the UK
 
@@ -39,11 +39,11 @@ Off-peak dates, route zones, cabin, and partner award space affect the price. Ta
 
 **Availability:** We did not confirm an open JFK–Paris seat or an exact fee quote for a date. Treat this as a planning example based on the published chart, not a bookable itinerary.
 
-### 3. A city stay through Virgin Red
+### 3. Another UK departure from Miami
 
-Virgin Red listings checked during research showed Virgin Hotels starting rates of **25,000 points in New Orleans, 27,500 in Dallas, and 32,500 in Nashville or New York**. Some listed fees were $59.61, $71.61, $70.65, and $40.16, respectively. At 1.4 Virgin Points per Chase point, those point prices are about 17,858, 19,643, and 23,215 Chase points by arithmetic.
+Virgin Atlantic lists Miami-to-London Saver seats from **7,500 Virgin Points plus $93.10** one-way in Economy. **6,000 Chase points become 8,400 Virgin Points** under the bonus, leaving 900 points after a 7,500-point award. This could suit travelers who can get to Miami cheaply and find a Saver seat on their dates.
 
-These were starting listings, not confirmed rooms or dates. The catalog defaulted to UK-region content during research. Confirm US account availability, stay dates, total cash cost, cancellation terms, and paid-rate alternatives before moving points.
+Compare the full trip cost, including a positioning flight or hotel if needed, with departing from your home airport. Do not book a separate positioning flight unless you are comfortable with missed-connection risk and extra costs. The $93.10 and 7,500-point figures are published starting prices; live space was not confirmed.
 
 ## How to check and book safely
 
@@ -92,12 +92,10 @@ Cover photo: [Anthony DELANOIX](https://unsplash.com/@anthonydelanoix) / [Unspla
 
 ## Sources and editorial checks
 
-- [Virgin Red: Chase transfer bonus](https://virgin.com/virgin-red/earn-virgin-points/40-bonus-transfer-chase-ultimate-rewards-points) — indexed offer details gave a Nov. 16–Dec. 30, 2026 window; the page returned an error during the original check. Refresh the official terms before publication.
-- [Virgin Atlantic Reward Seat Checker](https://www.virginatlantic.com/reward-flight-finder) — lowest Saver prices; live inventory did not load during research.
-- [Virgin Atlantic spend on flights](https://www.virginatlantic.com/en-US/spend-points) — official search snippet listed US-to-UK seats from 6,000 points and $93.10; page returned an error during original check.
-- [Virgin Red spend Virgin Points](https://www.virgin.com/virgin-red/spend-virgin-points) — listings showed hotel prices and fees above; catalog defaulted to UK-region content.
-- [Virgin Atlantic Air France partner page](https://www.virginatlantic.com/en-US/air-france) — refresh the partner chart and booking terms before publication.
-- [Frequent Miler current transfer bonuses](https://frequentmiler.com/current-point-transfer-bonuses/) — independent lead; a specific offer link returned 404 during research.
-- r/awardtravel discussion “Received 40% transfer bonus to Virgin Atlantic via email” — used as a lead only; it did not establish bookable inventory.
+- [Virgin Atlantic Saver reward seats](https://www.virginatlantic.com/en-US/flying-club/spend-points/reward-seats/saver-reward-seats) — official page checked December 11, 2026; lists New York–London from 6,000 points plus $93.10 and Miami–London from 7,500 points plus $93.10. Those are starting prices, not confirmed live seats.
+- [Virgin Atlantic Air France partner award chart](https://www.virginatlantic.com/en-US/flying-club/airline-partners/air-france) — official page checked December 11, 2026; shows 48,500 points for the off-peak one-way Business rate from East Coast North America (Zone 6) to Western/Central Europe (Zone 1). The page says partner awards are subject to availability and fees are additional.
+- [Chase-to-Virgin 40% transfer bonus report](https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/) — checked December 11, 2026; reports 1,000 Chase points becoming 1,400 Virgin Points through December 30, 2026, with transfers in 1,000-point increments. Confirm the offer and eligibility in the Chase transfer screen before acting.
+- [Virgin Atlantic Reward Seat Checker](https://www.virginatlantic.com/reward-flight-finder) — live inventory did not load during research.
+- [Public Reddit discussion: “40% Transfer Bonus to Virgin Atlantic”](https://www.reddit.com/r/ChaseSapphire/comments/1xz2p1j/40_transfer_bonus_to_virgin_atlantic/) — used as a research lead only; it did not establish bookable inventory.
 
-Before publishing, refresh the offer and official award costs, search dates and record any live inventory with timestamp, check internal links, and confirm any affiliate disclosure near relevant links. No affiliate link is included here.
+Availability was not verified for a specific date; search and confirm the exact route, passenger count, cabin, price, and fees before transferring. Offer details were checked against current reporting and Virgin Atlantic's official route and partner pages on December 11, 2026. Confirm eligibility and the final transfer ratio in Chase. No affiliate link is included here.

@@ -29,7 +29,8 @@ function metadata(title, description, route, imagePath, type) {
   const name = escapeHtml(`${title} | ${site.name}`);
   const summary = escapeHtml(description);
   const url = escapeHtml(site.url + route);
-  return `<title>${name}</title><meta name="description" content="${summary}"><link rel="canonical" href="${url}"><meta property="og:type" content="${type}"><meta property="og:title" content="${name}"><meta property="og:description" content="${summary}"><meta property="og:url" content="${url}"><meta property="og:image" content="${escapeHtml(site.url + imagePath)}">`;
+  const imageUrl = /^https?:\/\//i.test(imagePath) ? imagePath : site.url + imagePath;
+  return `<title>${name}</title><meta name="description" content="${summary}"><link rel="canonical" href="${url}"><meta property="og:type" content="${type}"><meta property="og:title" content="${name}"><meta property="og:description" content="${summary}"><meta property="og:url" content="${url}"><meta property="og:image" content="${escapeHtml(imageUrl)}">`;
 }
 
 function renderCard(post) {
