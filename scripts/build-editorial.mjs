@@ -84,6 +84,43 @@ function search() {
 function newPage(route, title, description, body, noindex = false) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | ${esc(site.name)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(site.url + route)}">${noindex?'<meta name="robots" content="noindex,follow">':''}<link rel="icon" href="/favicon.svg"></head><body>${body}</body></html>`;
 }
+// Keep SEO and social previews in sync with the editorial pages they describe.
+const searchCopy = {
+  '/': ['Points and Miles Travel Guides', 'Plan your first award trip, find two seats on the same flight, and compare points with cash using original guides and free tools.', '/images/tokyo-pagoda.jpg'],
+  '/cards/': ['Compare Travel Credit Cards', 'Compare a curated selection of travel credit cards by annual fee, benefits, and how you travel. See which card fits and when to skip it.'],
+  '/guides/': ['Free Points and Miles Guides', 'Find practical guides to earning rewards, booking flights and hotels with points, and planning your first award trip.'],
+  '/about/': ['About Kollin Reynolds', 'Meet Kollin Reynolds, the founder behind Reynolds Restful Getaways and its original points and miles guides.'],
+  '/disclosure/': ['Affiliate and Referral Disclosure', 'See how referral links and affiliate compensation work on Reynolds Restful Getaways.'],
+  '/privacy/': ['Privacy Policy', 'Learn how Reynolds Restful Getaways handles website analytics, contact messages, and newsletter requests.'],
+  '/terms/': ['Terms of Use', 'Read the terms for using Reynolds Restful Getaways and its travel guides, recommendations, and tools.'],
+  '/shop/': ['Recommended Travel Gear', 'Browse practical packing, charging, and comfort gear suggested by Reynolds Restful Getaways.'],
+  '/contact/': ['Contact Reynolds Restful Getaways', 'Get in touch with Reynolds Restful Getaways for questions or feedback about the site and its travel guides.'],
+  '/guides/points-and-miles-start-here/': ['Points and Miles for Beginners', 'Learn how to pick a trip, take stock of your rewards, and avoid transferring points before finding a bookable award.'],
+  '/guides/book-flights-with-points/': ['How to Book Flights With Points', 'Find award seats, compare miles and fees, and confirm the itinerary before transferring points to book your flight.'],
+  '/guides/book-hotels-with-points/': ['How to Book Hotels With Points', 'Compare a hotel award with the cash rate for the same dates and room, including fees and cancellation rules.'],
+  '/guides/tokyo-japan-points-trip/': ['Our Tokyo Trip With Points and Miles', 'See how we planned our summer trip to Tokyo, where points helped, and what we would do differently next time.'],
+  '/start/': ['Plan Your First Points Trip', 'Pick a trip, find an award flight and hotel, and compare your total cash cost. Includes a free five-step trip worksheet.', '/images/journal/planning-map.jpg'],
+  '/calculator/': ['Points vs. Cash Calculator', 'Calculate cents per point after award fees and compare paying with cash or points for the same flight or hotel.', '/images/journal/booking-desk.jpg'],
+};
+function updateSearchCopy(html, route) {
+  const [title, description, image] = searchCopy[route];
+  const name = title === site.name ? title : title + ' | ' + site.name;
+  const meta = (attribute, key, value) => {
+    const pattern = new RegExp(`<meta\\b[^>]*\\b${attribute}="${key}"[^>]*>`);
+    const tag = `<meta ${attribute}="${key}" content="${esc(value)}">`;
+    html = pattern.test(html) ? html.replace(pattern, () => tag) : html.replace('</head>', () => tag + '</head>');
+  };
+  html = html.replace(/<title>[^<]*<\/title>/, () => `<title>${esc(name)}</title>`);
+  meta('name', 'description', description);
+  meta('property', 'og:type', 'website');
+  meta('property', 'og:title', name);
+  meta('property', 'og:description', description);
+  meta('property', 'og:url', site.url + route);
+  if (image) meta('property', 'og:image', site.url + image);
+  meta('name', 'twitter:card', 'summary_large_image');
+  return html;
+}
+
 export function buildEditorial(dist) {
   // Reuse the exact globe, plane, and wordmark from the previous homepage.
   const oldHome = fs.readFileSync(path.join(dist,'index.html'),'utf8');
@@ -114,7 +151,6 @@ export function buildEditorial(dist) {
         if(route==='/'){
           const newsletter=html.match(/<section class="newsletter wrap">[\s\S]*?<\/section>/)?.[0];
           html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>homepage(newsletter));
-          html=html.replace(/<title>[^<]*<\/title>/,'<title>Reynolds Restful Getaways | Points, miles &amp; real trips</title>');
         } else if(route==='/guides/'){
           const newsletter=html.match(/<section class="newsletter wrap">[\s\S]*?<\/section>/)?.[0];
           html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>guideHub(newsletter));
@@ -131,6 +167,7 @@ export function buildEditorial(dist) {
         if(!html.includes('class="ed-footer"')) html=html.replace('</body>',()=>footer(brand)+'</body>');
         if(route!=='/posts/tokyo-japan-points-trip/') html=html.replaceAll('href="/posts/tokyo-japan-points-trip/"','href="/guides/tokyo-japan-points-trip/"');
         html=html.replace('</head>','<link rel="stylesheet" href="/editorial.css"><script defer src="/editorial.js"></script></head>');
+        if(Object.hasOwn(searchCopy, route)) html=updateSearchCopy(html, route);
         fs.writeFileSync(file,html);
       }
     }
